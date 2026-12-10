@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Same Domain Tab Grouper",
+  "version": "1.0.0",
+  "description": "Adds a new tab to the only group in its window whose members all share its hostname.",
+  "minimum_chrome_version": "102",
+  "permissions": ["tabs", "webNavigation", "storage"],
+  "background": {
+    "service_worker": "background.mjs",
+    "type": "module"
+  }
+}
